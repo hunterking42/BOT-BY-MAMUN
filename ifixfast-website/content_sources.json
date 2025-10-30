@@ -1,0 +1,96 @@
+{
+  "project": "IFixFast Website",
+  "description": "Complete responsive website for IFixFast brand with content attribution from Facebook pages",
+  "facebook_pages": {
+    "official": "https://www.facebook.com/IFixFastOfficial",
+    "training": "https://www.facebook.com/IFixFastTrainingCenter",
+    "training_bd": "https://www.facebook.com/IFixFastTrainingCenterbd",
+    "unlock": "https://www.facebook.com/IFixFastUnlock"
+  },
+  "content_attribution": {
+    "note": "All content displayed on this website is sourced from the above Facebook pages with proper attribution.",
+    "attribution_method": "Each content item includes a link to the original Facebook post",
+    "copyright_notice": "All assets shown are used with attribution to their original Facebook pages. Contact us for removal requests."
+  },
+  "content_types": {
+    "services": {
+      "source": "IFixFastOfficial Facebook page",
+      "description": "Service information including repair, unlock, and training services",
+      "attribution_required": true
+    },
+    "training_courses": {
+      "source": "IFixFastTrainingCenter and IFixFastTrainingCenterbd Facebook pages",
+      "description": "Training course details, schedules, and registration information",
+      "attribution_required": true
+    },
+    "gallery": {
+      "source": "All Facebook pages",
+      "description": "Images and videos of repair work, training sessions, and customer projects",
+      "attribution_required": true,
+      "note": "Each gallery item includes original Facebook post URL"
+    },
+    "blog_posts": {
+      "source": "All Facebook pages",
+      "description": "Facebook posts converted to blog format with full attribution",
+      "attribution_required": true
+    },
+    "testimonials": {
+      "source": "All Facebook pages",
+      "description": "Customer reviews and testimonials from Facebook",
+      "attribution_required": true
+    }
+  },
+  "import_instructions": {
+    "step_1": "Visit the Facebook pages listed above",
+    "step_2": "Download or screenshot the content you want to import",
+    "step_3": "Copy the Facebook post URL for attribution",
+    "step_4": "Login to admin panel (admin@ifixfast.com / admin123)",
+    "step_5": "Navigate to 'Import from Facebook' section",
+    "step_6": "Fill out the form with content details and upload the file",
+    "step_7": "Always provide the original Facebook post URL",
+    "step_8": "Check 'Requires Permission' if unsure about copyright"
+  },
+  "legal_compliance": {
+    "privacy_policy": "Available at /pages/privacy.php",
+    "copyright_disclaimer": "All Facebook assets are used with attribution. Contact form available for removal requests.",
+    "data_collection": "Website stores form submissions (contact, unlock requests, training registrations)",
+    "facebook_attribution": "All content includes source attribution with links to original posts"
+  },
+  "technical_details": {
+    "framework": "Custom PHP (no framework dependency)",
+    "database": "MySQL with auto-creation schema",
+    "responsive": "Mobile-first responsive design",
+    "seo": "Meta tags, Schema.org structured data included",
+    "security": "Password hashing, SQL injection protection, XSS prevention"
+  },
+  "sample_content_structure": {
+    "gallery_item": {
+      "id": 1,
+      "title": "iPhone Screen Repair",
+      "description": "Professional iPhone 13 screen replacement",
+      "image_path": "uploads/xxxxx.jpg",
+      "type": "image",
+      "category": "Repair",
+      "fb_source": "https://www.facebook.com/IFixFastOfficial/posts/xxxxx",
+      "fb_post_date": "2024-01-15",
+      "requires_permission": false,
+      "status": "active"
+    },
+    "blog_post": {
+      "id": 1,
+      "title": "New Training Batch Starting Soon",
+      "content": "We are excited to announce our new mobile repair training batch...",
+      "image": "uploads/xxxxx.jpg",
+      "fb_source": "https://www.facebook.com/IFixFastTrainingCenter/posts/xxxxx",
+      "fb_post_date": "2024-01-20",
+      "author": "IFixFast Team",
+      "status": "published"
+    }
+  },
+  "deployment_ready": true,
+  "admin_credentials": {
+    "email": "admin@ifixfast.com",
+    "password": "admin123",
+    "note": "IMPORTANT: Change password after first login!"
+  }
+}
